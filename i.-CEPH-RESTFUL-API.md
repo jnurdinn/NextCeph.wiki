@@ -1,6 +1,7 @@
 RESTful plugin offers the REST API access to the status of the cluster over an SSL-secured connection.
 
-The restful module is enabled with:
+# Launch Plugin
+The restful module can be enabled by using:
 ```
 # ceph mgr module enable restful
 ```
