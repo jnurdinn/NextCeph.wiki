@@ -1,4 +1,4 @@
-Hereby I enlist all APIs retrieved from ``https://localhost:8003/`` :
+Hereby I enlist all APIs retrieved from ``https://localhost:8003/`` in JSON format :
 ```
 {
     "/": {
