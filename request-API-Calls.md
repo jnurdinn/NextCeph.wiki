@@ -9,13 +9,12 @@ COMMAND("osd ls " \
         "show all OSD ids", "osd", "r", "cli,rest")
 ```
 
-The **prefix** is ``osd ls``. The optional argument’s name is ``epoch`` and it is of type ``CephInt``, i.e. ``integer``. This means that you need to do the following **POST** request to schedule the command in PHP:
+The **prefix** is ``osd ls``. The optional argument’s name is ``epoch`` and it is of type ``CephInt``, i.e. ``integer``. This means that you need to do the following **POST** request to schedule the command. On PHP, you can use these codes below:
 ```
 $jsondata = array('prefix'=>'osd ls','epoch'=> 0 );
 $jsondata = json_encode($jsondata);
-$url = 'https://'.$nc_config['mgr_host'].':'.$nc_config['mgr_port'].'/request?wait=1';
-$login = $nc_config['user'];
-$pass = $nc_config['psswd'];
+
+$url = 'https://'.$ip.':'.$port.'/request?wait=1';
 $ch = curl_init();
 curl_setopt($ch, CURLOPT_URL,$url);
 curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, 0);
@@ -25,4 +24,9 @@ curl_setopt($ch, CURLOPT_USERPWD, "$login:$pass");
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
 curl_setopt($ch, CURLOPT_POST, true);
 curl_setopt($ch, CURLOPT_POSTFIELDS, $jsondata);
+
+$result = curl_exec($ch);
+curl_close($ch);
+
+echo $result;
 ```
