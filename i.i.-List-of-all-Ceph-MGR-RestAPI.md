@@ -1,12 +1,4 @@
-Hereby I enlist all Rest API Calls for Ceph MGR that I used for this project:
-| URL | Method |                                                Info                                               |   |   |
-|:---:|:------:|:-------------------------------------------------------------------------------------------------:|:-:|:-:|
-|  /  |   GET  |  Show the basic information for the REST API This includes values like api version or auth method |   |   |
-|     |        |                                                                                                   |   |   |
-|     |        |                                                                                                   |   |   |
-## 1. /doc Calls
-
-## 2. /request Calls
+Here's all the Rest API Calls for Ceph MGR listed from https://localhost:8003/doc:
 ```
 }
     "/": {
