@@ -1,12 +1,13 @@
-Hereby I enlist all APIs retrieved from ``https://localhost:8003/`` in JSON format :
+Hereby I enlist all Rest API Calls for Ceph MGR that I used for this project :
 ```
-{
     "/": {
         "GET": [
             "Show the basic information for the REST API",
             "This includes values like api version or auth method"
         ]
-    },
+    }
+```
+```
     "/config/cluster": {
         "GET": [
             "Show all cluster configuration options"
