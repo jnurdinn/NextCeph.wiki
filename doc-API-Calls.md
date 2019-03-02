@@ -1,10 +1,3 @@
-/***
-| __Animals__ | __Sports__ | __Fruits__ |
-|-------------|------------|------------|
-| Cat         | Soccer     | Apple      |
-| Dog         | Basketball | Orange     |
-***/
-
 Here's all the Rest API Calls for Ceph MGR listed from https://localhost:8003/doc:
 
 ## 1. /
