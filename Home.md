@@ -1,3 +1,3 @@
 Welcome to the NextCeph wiki!
 
-Basic Documentations on building a NextCLoud App and Ceph Restful API. Coming Soon
+Here's my documentation I wrote based on my NextCeph App Developement. Contains on how to mess up with NextCLoud App, Ceph MGR Restful API, and make simple Python Restful services.
