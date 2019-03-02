@@ -1,7 +1,7 @@
 Here's all the Rest API Calls for Ceph MGR listed from https://localhost:8003/doc:
 
-| __URL__ | __Method__ | ______Info______ |
-|---------|------------|------------------|
+| _____URL_____ | __Method__ | ______Info______ |
+|---------------|------------|------------------|
 | /       | GET        | Show the basic information for the REST API. This includes values like api version or auth method.             |
 | /config/cluster     | GET | Show all cluster configuration options           |
 
