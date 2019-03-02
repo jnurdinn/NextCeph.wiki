@@ -11,9 +11,11 @@ COMMAND("osd ls " \
 
 The **prefix** is ``osd ls``. The optional argument’s name is ``epoch`` and it is of type ``CephInt``, i.e. ``integer``. This means that you need to do the following **POST** request to schedule the command. On PHP, you can use these codes below:
 ```
+//Define prefix
 $jsondata = array('prefix'=>'osd ls','epoch'=> 0 );
 $jsondata = json_encode($jsondata);
 
+//Call curl request using method POST
 $url = 'https://'.$ip.':'.$port.'/request?wait=1';
 $ch = curl_init();
 curl_setopt($ch, CURLOPT_URL,$url);
@@ -25,8 +27,8 @@ curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
 curl_setopt($ch, CURLOPT_POST, true);
 curl_setopt($ch, CURLOPT_POSTFIELDS, $jsondata);
 
+//Execute Curl Request and Print It on the Screen
 $result = curl_exec($ch);
 curl_close($ch);
-
 echo $result;
 ```
