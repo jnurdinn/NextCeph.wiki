@@ -4,7 +4,6 @@ Here are all the Rest API Calls for Ceph MGR listed from https://localhost:8003/
 |---------------|------------|------------------|
 | /       | GET        | Show the basic information for the REST API. This includes values like api version or auth method.|
 | /config/cluster   | GET | Show all cluster configuration options           |
-| /config/cluster   | GET | Show all cluster configuration options          |
 | /config/cluster/{arg}   | GET | Show specific {arg} configuration option           |
 | /config/osd   | GET | Show OSD configuration options           |
 | /config/osd   | PATCH | Modify OSD configration options           |
