@@ -8,30 +8,18 @@ Here's all the Rest API Calls for Ceph MGR listed from https://localhost:8003/do
 | /config/cluster/{arg}   | GET | Show specific {arg} configuration option           |
 | /config/osd   | GET | Show OSD configuration options           |
 | /config/osd   | PATCH | Modify OSD configration options           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
-| /config/cluster   | GET | Show all cluster configuration options.           |
+| /crush/rule   | GET | Show crush rules           |
+| /doc   | GET | Show documentation information           |
+| /mon   | GET | Show the information for all the monitors           |
+| /mon/{arg}   | GET | Show the information for the monitor name           |
+| /osd   | GET | Show the information for all the OSDs           |
+| /osd/{arg}   | GET | Show the information for the OSD id           |
+| /osd/{arg}   | PATCH | Modify the state (up, in) of the OSD id or reweight it           |
+| /osd/{arg}/command   | GET | Show all cluster configuration options.           |
+| /osd/{arg}/command   | POST | Run the implemented command for the OSD id
+| /pool   | GET | Show the information for all the pools           |
+| /pool   | POST | Create a new pool, requires name and pg_num dict arguments           |
 
-
-## 1. /
-Method:
-GET
-Info:
-Show the basic information for the REST API, this includes values like api version or auth method.
-
-## 2. /config/cluster
-Method:
-GET
-Info:
-Show all cluster configuration options.
 ```
 }
     "/": {
