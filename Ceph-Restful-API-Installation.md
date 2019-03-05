@@ -49,3 +49,115 @@ import requests
 r = requests.get('https://10.10.2.100:9005/doc',verify=False, auth=('user','79b51cd9-348e-4822-92e0-25dfec5221b4'))
 print(r.json())
 ```
+
+Here's a note :
+```
+node ls -> list all nodes in cluster
+fsid -> cluster uuid
+
+{
+    "mon": {
+        "node1": [
+            "node1"
+        ],
+        "node2": [
+            "node2"
+        ],
+        "node3": [
+            "node3"
+        ]
+    },
+    "osd": {
+        "node1": [
+            3,
+            4,
+            5
+        ],
+        "node2": [
+            6,
+            7,
+            9
+        ],
+        "node3": [
+            0,
+            1,
+            2
+        ]
+    },
+    "mds": {},
+    "mgr": {
+        "node1": [
+            "node1"
+        ]
+    }
+}
+object(stdClass)#3487 (9) {
+  ["failed"]=>
+  array(0) {
+  }
+  ["finished"]=>
+  array(1) {
+    [0]=>
+    object(stdClass)#3489 (3) {
+      ["command"]=>
+      string(7) "node ls"
+      ["outb"]=>
+      string(497) "{
+    "mon": {
+        "node1": [
+            "node1"
+        ],
+        "node2": [
+            "node2"
+        ],
+        "node3": [
+            "node3"
+        ]
+    },
+    "osd": {
+        "node1": [
+            3,
+            4,
+            5
+        ],
+        "node2": [
+            6,
+            7,
+            9
+        ],
+        "node3": [
+            0,
+            1,
+            2
+        ]
+    },
+    "mds": {},
+    "mgr": {
+        "node1": [
+            "node1"
+        ]
+    }
+}
+"
+      ["outs"]=>
+      string(0) ""
+    }
+  }
+  ["has_failed"]=>
+  bool(false)
+  ["id"]=>
+  string(15) "139903452499216"
+  ["is_finished"]=>
+  bool(true)
+  ["is_waiting"]=>
+  bool(false)
+  ["running"]=>
+  array(0) {
+  }
+  ["state"]=>
+  string(7) "success"
+  ["waiting"]=>
+  array(0) {
+  }
+}
+```
