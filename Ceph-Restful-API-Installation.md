@@ -14,7 +14,7 @@ All connections to restful are secured with SSL. You can generate a self-signed 
 ## Specify IP and Port
 Configure where the IP and Port will be listened by typing these commands:
 ```
-# ceph config set mgr gr/restful/server_addr $IP
+# ceph config set mgr mgr/restful/server_addr $IP
 # ceph config set mgr mgr/restful/server_port $PORT
 ```
 By default, restful will listen on port 8003.
