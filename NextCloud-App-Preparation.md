@@ -1,4 +1,4 @@
-For easier development, we are going to prepare a development environment for Nextcloud. In this documentation, I am going to use version 14. 
+For easier development, we are going to prepare a development environment for Nextcloud and generate a Skeleton App. In this documentation, I am going to use version 14. 
 
 ## Retrieve the Development Environment
 Clone Nextcloud Server Repo from Github:
