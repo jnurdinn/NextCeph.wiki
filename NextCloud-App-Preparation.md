@@ -14,3 +14,8 @@ Start the Development Server using PHP by typing this commands:
 # php -S localhost:9000
 ```
 In this case, we're going serve the Nextcloud via localhost on port 9000.
+
+## Prepare Skeleton App
+Prepare a Skeleton App, which can be generated [here](https://apps.nextcloud.com/developer/apps/generate).
+
+Download the compressed file and place it in `/apps` directory. You can then enable your recently made skeleton app on the ``App Page``.
