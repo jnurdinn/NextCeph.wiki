@@ -9,7 +9,7 @@ Clone Nextcloud Server Repo from Github:
 ```
 
 ## Start the Development Server
-Start the Development Server using PHP by typing this commands:
+Start the Development Server using PHP by typing this command:
 ```
 # php -S localhost:9000
 ```
