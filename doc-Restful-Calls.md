@@ -88,15 +88,31 @@ In the Python interpreter, enter:
 ```
 Replace :
 * {id} with the ID of the OSD listed in the osd field
-* {command} with the process (``scrub``, ``deep-scrub``, or ``repair``) you want to start. Verify it the process is supported on the OSD. See [here for details](https://access.redhat.com/documentation/en-us/red_hat_ceph_storage/3/html/ceph_management_api/questions-and-answers#how-can-i-determine-what-processes-can-be-scheduled-on-an-osd).
+* {command} with the process (``scrub``, ``deep-scrub``, or ``repair``) you want to start. Verify it the process is supported on the OSD, using method GET on -> ``https://<ceph-mgr>:8003/osd/<id>/command``
 
 ### Create New Pool
 In the Python interpreter, enter:
 ```
+>> import requests
+>> result = requests.post('https://<ceph-mgr>:8003/pool', json={"name": "<name>", "pg_num": <number>}, auth=("<user>", "<password>"))
+>> print result.json()
 ```
+Replace :
+* {name} with the name of the new pool
+* {number} with the number of the placement groups
 
 ## DELETE CALLS
 ### Remove Pool
+This request is by default forbidden. To allow it, add the following parameter to the Ceph configuration guide :
+``
+mon_allow_pool_delete = true
+``
+
 In the Python interpreter, enter:
 ```
+>> import requests
+>> result = requests.delete('https://<ceph-mgr>:8003/pool/<id>', auth=("<user>", "<password>"))
+>> print result.json()
 ```
+Replace :
+* {id} with the ID the pool listed in the pool field
