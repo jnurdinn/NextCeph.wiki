@@ -50,8 +50,10 @@ In the Python interpreter, enter:
 >> result = requests.patch('https://<ceph-mgr>:8003/osd/<id>', json={"<state>": <value>}, auth=("<user>", "<password>"))
 >> print result.json()
 ```
-Replace:
-
+Replace :
+* {state} with the state to change (``in`` or ``up``)
+* {value} with ``True`` or ``False``
+* {id} with the ID of the OSD listed in the osd field
 
 ### Reweight OSD
 In the Python interpreter, enter:
@@ -62,10 +64,6 @@ In the Python interpreter, enter:
 In the Python interpreter, enter:
 ```
 ```
-* {state} with the state to change (``in`` or ``up``)
-* {value} with ``True`` or ``False``
-* {id} with the ID of the OSD listed in the osd field
-
 ## POST CALLS
 ### Make a Scheduled Process in OSD
 In the Python interpreter, enter:
