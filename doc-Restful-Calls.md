@@ -82,7 +82,13 @@ Replace :
 ### Make a Scheduled Process in OSD
 In the Python interpreter, enter:
 ```
+>> import requests
+>> result = requests.post('https://<ceph-mgr>:8003/osd/<id>/command', json={"command": "<command>"}, auth=("<user>", "<password>"))
+>> print result.json()
 ```
+Replace :
+* {id} with the ID of the OSD listed in the osd field
+* {command} with the process (``scrub``, ``deep-scrub``, or ``repair``) you want to start. Verify it the process is supported on the OSD. See [here for details](https://access.redhat.com/documentation/en-us/red_hat_ceph_storage/3/html/ceph_management_api/questions-and-answers#how-can-i-determine-what-processes-can-be-scheduled-on-an-osd).
 
 ### Create New Pool
 In the Python interpreter, enter:
