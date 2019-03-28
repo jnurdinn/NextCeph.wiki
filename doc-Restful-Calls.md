@@ -28,3 +28,6 @@ Here are all the Rest API Calls for Ceph MGR listed from https://localhost:8003/
 | /request/{arg}   | DELETE | Remove the request id from the database           |
 | /server   | GET | Show the information for all the servers           |
 | /server/{arg}   | GET | Show the information for the server fqdn           |
+
+## PATCH Calls
+### OSD Config
