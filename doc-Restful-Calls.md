@@ -31,3 +31,14 @@ Here are all the Rest API Calls for Ceph MGR listed from https://localhost:8003/
 
 ## PATCH Calls
 ### OSD Config
+On the command line, use:
+``
+>> import requests
+>> result = requests.patch('https://<ceph-mgr>:8003/config/osd', json={"<option>": <value>}, auth=("<user>", "<password>"))
+>> print result.json()
+``
+Replace:
+* <option> with the option to modify; pause, noup, nodown, noout, noin, nobackfill, norecover, noscrub, nodeep-scrub
+* <value> with true or false
+* <user> with the user name
+* <ceph-mgr> with the IP address or short host name of the node with the active ceph-mgr instance
