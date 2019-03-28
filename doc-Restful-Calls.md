@@ -29,8 +29,10 @@ Here are all the Rest API Calls for Ceph MGR listed from https://localhost:8003/
 | /server   | GET | Show the information for all the servers           |
 | /server/{arg}   | GET | Show the information for the server fqdn           |
 
+GET method can be straightforward, but I'm going to add more info for PATCH, POST, and DELETE since they need some parameters formatted in JSON to call. Examples will be written in Python since it's much shorter than PHP.
+
 ## PATCH Calls
-### OSD Config
+### Change OSD Config
 In the Python interpreter, enter:
 ```
 >> import requests
@@ -38,13 +40,18 @@ In the Python interpreter, enter:
 >> print result.json()
 ```
 Replace:
-* {option} with the option to modify; pause, noup, nodown, noout, noin, nobackfill, norecover, noscrub, nodeep-scrub
-* {value} with true or false
+* {option} with the option to modify; ``pause``, ``noup``, ``nodown``, ``noout``, ``noin``, ``nobackfill``, ``norecover``, ``noscrub``, ``nodeep-scrub``
+* {value} with ``true or ``false``
 
-### OSD State
+### Change OSD State
 In the Python interpreter, enter:
 ```
+>> import requests
+>> result = requests.patch('https://<ceph-mgr>:8003/osd/<id>', json={"<state>": <value>}, auth=("<user>", "<password>"))
+>> print result.json()
 ```
+Replace:
+
 
 ### Reweight OSD
 In the Python interpreter, enter:
@@ -55,6 +62,9 @@ In the Python interpreter, enter:
 In the Python interpreter, enter:
 ```
 ```
+* {state} with the state to change (``in`` or ``up``)
+* {value} with ``True`` or ``False``
+* {id} with the ID of the OSD listed in the osd field
 
 ## POST CALLS
 ### Make a Scheduled Process in OSD
