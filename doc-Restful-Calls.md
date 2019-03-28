@@ -41,7 +41,7 @@ In the Python interpreter, enter:
 ```
 Replace:
 * {option} with the option to modify; ``pause``, ``noup``, ``nodown``, ``noout``, ``noin``, ``nobackfill``, ``norecover``, ``noscrub``, ``nodeep-scrub``
-* {value} with ``true or ``false``
+* {value} with ``true`` or ``false``
 
 ### Change OSD State
 In the Python interpreter, enter:
@@ -58,12 +58,26 @@ Replace :
 ### Reweight OSD
 In the Python interpreter, enter:
 ```
+>> import requests
+>> result = requests.patch('https://<ceph-mgr>:8003/osd/<id>', json={"reweight": <value>}, auth=("<user>", "<password>"))
+>> print result.json()
 ```
+Replace :
+* {value} with the new weight
+* {id} with the ID of the OSD listed in the osd field
 
 ### Change Info on Pool
 In the Python interpreter, enter:
 ```
+>> import requests
+>> result = requests.patch('https://<ceph-mgr>:8003/pool/<id>', json={"<option>": <value>}, auth=("<user>", "<password>"))
+>> print result.json()
 ```
+Replace :
+* {id} with the ID the pool listed in the pool field
+* {option} with the option to modify
+* {value} with the new value of the option
+
 ## POST CALLS
 ### Make a Scheduled Process in OSD
 In the Python interpreter, enter:
