@@ -1,4 +1,4 @@
-# Welcome to the NextCeph wiki!
+# Welcome to NextCeph Wiki!
 
 Here's my documentation I wrote based on my NextCeph App Developement.
 
