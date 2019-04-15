@@ -8,7 +8,6 @@
   * [Routes](https://github.com/mamanberliansyah/NextCeph/wiki/NextCloud-Routes)
   * [Controller](https://github.com/mamanberliansyah/NextCeph/wiki/NextCloud-Controller)
   * [Template](https://github.com/mamanberliansyah/NextCeph/wiki/NextCloud-Template)
-  * [CSS]()
 * [GoLang](https://github.com/mamanberliansyah/NextCeph/wiki/Golang-Preparation)
   * [Restful Service](https://github.com/mamanberliansyah/NextCeph/wiki/Restful-Service)
   * [Go-Ceph Binding](https://github.com/mamanberliansyah/NextCeph/wiki/GoCeph-Binding)
