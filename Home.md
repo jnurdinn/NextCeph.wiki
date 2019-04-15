@@ -2,7 +2,7 @@
 
 Here's my documentation I wrote based on my NextCeph App Developement.
 
-Contains on how to mess up with **NextCLoud App**, **Ceph MGR Restful API**, and make a simple **GoLang Restful Service**.
+Contains documentations revolving around **NextCLoud App**, **Ceph MGR Restful API**, and a fusion on **Go Restful Service** with **Librados Go Bindings**.
 
 ## List of Contents
 * [Introduction](https://github.com/mamanberliansyah/NextCeph/wiki)
